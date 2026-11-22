@@ -303,6 +303,31 @@ const rawBasicsCards = [
         text: "A plain-English guide to Kidney Yin Deficiency in traditional food writing: a phrase composed of Kidney, Yin, and Deficiency from a historical system.",
   },
 
+  {
+    "slug": "what-is-herbal-tea-a-plain-english-guide-to-infusions-and-tisanes",
+    "title": "What Is Herbal Tea? A Plain-English Guide to Infusions and Tisanes",
+    "text": "A plain-English guide to herbal tea: what infusions and tisanes are, how they differ from true tea, and how to approach them in the kitchen."
+  },
+  {
+    "slug": "herbal-tea-vs-tea-what-is-the-difference",
+    "title": "Herbal Tea vs. Tea: What Is the Difference?",
+    "text": "A plain-English guide to herbal tea versus tea: what makes a tisane different from tea made from the Camellia sinensis plant, with clear kitchen context."
+  },
+  {
+    "slug": "caffeine-free-herbal-tea-a-beginner-s-kitchen-guide",
+    "title": "Caffeine-Free Herbal Tea: A Beginner's Kitchen Guide",
+    "text": "A plain-English guide to caffeine-free herbal tea: which infusions contain no caffeine and how to choose them in a beginner's kitchen."
+  },
+  {
+    "slug": "how-to-make-herbal-tea-a-simple-food-first-method",
+    "title": "How to Make Herbal Tea: A Simple Food-First Method",
+    "text": "A plain-English guide to making herbal tea: a simple food-first method for steeping herbs and botanicals at home."
+  },
+  {
+    "slug": "how-to-steep-loose-leaf-herbal-tea-a-clear-beginner-method",
+    "title": "How to Steep Loose-Leaf Herbal Tea: A Clear Beginner Method",
+    "text": "A plain-English guide to steeping loose-leaf herbal tea: a clear beginner method for infusing dried leaves and flowers."
+  },
 ];
 
 export const basicsCards = rawBasicsCards.map((card) => sanitizeContentCard(card));
