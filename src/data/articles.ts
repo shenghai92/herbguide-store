@@ -6798,6 +6798,286 @@ const rawBasicsArticles: ContentArticle[] = [
       "U.S. Food and Drug Administration. CPG Sec. 525.750: Spices—Definitions. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions"
     ]
   },
+  {
+    "slug": "loose-leaf-tea-vs-tea-bags-a-practical-kitchen-comparison",
+    "title": "Loose-Leaf Tea vs. Tea Bags: A Practical Kitchen Comparison",
+    "description": "A plain-English guide to loose-leaf tea versus tea bags: how the two forms differ in flavor, steeping, and everyday kitchen use.",
+    "eyebrow": "Basics & Concepts",
+    "intro": "This is a plain-English guide to loose-leaf tea versus tea bags for readers who want clear kitchen language before they make a tea, compare ingredients, or browse traditional food content. HerbGuide uses food and traditional terminology as educational context. It does not turn an everyday search into a personal label or one-to-one recommendation.",
+    "sections": [
+      {
+        "title": "What this term means in plain English",
+        "paragraphs": [
+          "Loose-leaf tea versus tea bags is easiest to understand by starting with the kitchen question behind the words: what is being prepared, what form is the ingredient in, and what result does the cook expect in flavor, aroma, and texture? That approach is more useful than assuming every tea or herb page makes a broad promise.",
+          "In practice, a reader may encounter the term on product labels, recipe pages, or cultural food writing. The most reliable next step is to identify the actual food ingredient and its intended use rather than treating a broad phrase as a guarantee."
+        ]
+      },
+      {
+        "title": "Why readers look for this idea",
+        "paragraphs": [
+          "Searchers often want a quick answer because the vocabulary around teas, herbs, cookware, and pantry ingredients can feel inconsistent. A clear definition creates a bridge between a grocery shelf and a home recipe. USDA FoodData Central is one public starting point for neutral food-data context."
+        ]
+      },
+      {
+        "title": "How HerbGuide uses the term",
+        "paragraphs": [
+          "HerbGuide uses loose-leaf tea versus tea bags in a food-first way. We explain the phrase, give a kitchen example, and point readers to related pages. When traditional language appears, it is presented as part of a historical and cultural framework—not as a modern clinical category."
+        ]
+      },
+      {
+        "title": "A practical kitchen example",
+        "paragraphs": [
+          "A beginner can turn this idea into a useful kitchen habit: choose one food-grade ingredient, use a small amount, notice the aroma, and write down what changed after steeping or cooking. Keep the recipe simple enough that one flavor is easy to recognize.",
+          "When a product is sold as a concentrated supplement, the situation is different. NCCIH explains that supplements may differ from research products and can have different safety considerations; this article stays on the food-and-kitchen side of that boundary."
+        ]
+      },
+      {
+        "title": "Use this topic with clear boundaries",
+        "paragraphs": [
+          "Food preparation is not individualized guidance. Buy food-grade ingredients from reliable sellers, store dried items away from moisture, and use ordinary food-safety practices. FDA guidance on spices recommends basic food handling and recognizes that cooking can be part of safe food preparation."
+        ]
+      },
+      {
+        "title": "Suggested HerbGuide reading",
+        "paragraphs": [],
+        "bullets": [
+          "How to Build a Simple Herbal Tea Routine",
+          "Kitchen Traditions",
+          "Balanced Pantry Habits"
+        ]
+      }
+    ],
+    "references": [
+      "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/",
+      "U.S. Food and Drug Administration. Questions & Answers on Improving the Safety of Spices. https://www.fda.gov/food/risk-and-safety-assessments-food/questions-answers-improving-safety-spices",
+      "National Center for Complementary and Integrative Health. Dietary and Herbal Supplements. https://www.nccih.nih.gov/health/dietary-and-herbal-supplements",
+      "U.S. Food and Drug Administration. CPG Sec. 525.750: Spices—Definitions. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions"
+    ]
+  },
+  {
+    "slug": "cold-brew-herbal-tea-a-plain-english-make-ahead-guide",
+    "title": "Cold Brew Herbal Tea: A Plain-English Make-Ahead Guide",
+    "description": "A plain-English guide to cold brew herbal tea: a make-ahead method for steeping herbs and botanicals slowly in cool water.",
+    "eyebrow": "Basics & Concepts",
+    "intro": "This is a plain-English guide to cold brew herbal tea for readers who want clear kitchen language before they make a tea, compare ingredients, or browse traditional food content. HerbGuide uses food and traditional terminology as educational context. It does not turn an everyday search into a personal label or one-to-one recommendation.",
+    "sections": [
+      {
+        "title": "What this term means in plain English",
+        "paragraphs": [
+          "Cold brew herbal tea is easiest to understand by starting with the kitchen question behind the words: what is being prepared, what form is the ingredient in, and what result does the cook expect in flavor, aroma, and texture? That approach is more useful than assuming every tea or herb page makes a broad promise.",
+          "In practice, a reader may encounter the term on product labels, recipe pages, or cultural food writing. The most reliable next step is to identify the actual food ingredient and its intended use rather than treating a broad phrase as a guarantee."
+        ]
+      },
+      {
+        "title": "Why readers look for this idea",
+        "paragraphs": [
+          "Searchers often want a quick answer because the vocabulary around teas, herbs, cookware, and pantry ingredients can feel inconsistent. A clear definition creates a bridge between a grocery shelf and a home recipe. USDA FoodData Central is one public starting point for neutral food-data context."
+        ]
+      },
+      {
+        "title": "How HerbGuide uses the term",
+        "paragraphs": [
+          "HerbGuide uses cold brew herbal tea in a food-first way. We explain the phrase, give a kitchen example, and point readers to related pages. When traditional language appears, it is presented as part of a historical and cultural framework—not as a modern clinical category."
+        ]
+      },
+      {
+        "title": "A practical kitchen example",
+        "paragraphs": [
+          "A beginner can turn this idea into a useful kitchen habit: choose one food-grade ingredient, use a small amount, notice the aroma, and write down what changed after steeping or cooking. Keep the recipe simple enough that one flavor is easy to recognize.",
+          "When a product is sold as a concentrated supplement, the situation is different. NCCIH explains that supplements may differ from research products and can have different safety considerations; this article stays on the food-and-kitchen side of that boundary."
+        ]
+      },
+      {
+        "title": "Use this topic with clear boundaries",
+        "paragraphs": [
+          "Food preparation is not individualized guidance. Buy food-grade ingredients from reliable sellers, store dried items away from moisture, and use ordinary food-safety practices. FDA guidance on spices recommends basic food handling and recognizes that cooking can be part of safe food preparation."
+        ]
+      },
+      {
+        "title": "Suggested HerbGuide reading",
+        "paragraphs": [],
+        "bullets": [
+          "Chrysanthemum Tea Basics",
+          "Kitchen Traditions",
+          "Seasonal Kitchen Ideas"
+        ]
+      }
+    ],
+    "references": [
+      "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/",
+      "U.S. Food and Drug Administration. Questions & Answers on Improving the Safety of Spices. https://www.fda.gov/food/risk-and-safety-assessments-food/questions-answers-improving-safety-spices",
+      "National Center for Complementary and Integrative Health. Dietary and Herbal Supplements. https://www.nccih.nih.gov/health/dietary-and-herbal-supplements",
+      "U.S. Food and Drug Administration. CPG Sec. 525.750: Spices—Definitions. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions"
+    ]
+  },
+  {
+    "slug": "tea-infusion-vs-decoction-a-plain-english-kitchen-difference",
+    "title": "Tea Infusion vs. Decoction: A Plain-English Kitchen Difference",
+    "description": "A plain-English guide to tea infusion versus decoction: how steeping and simmering extract flavor differently in the kitchen.",
+    "eyebrow": "Basics & Concepts",
+    "intro": "This is a plain-English guide to tea infusion versus decoction for readers who want clear kitchen language before they make a tea, compare ingredients, or browse traditional food content. HerbGuide uses food and traditional terminology as educational context. It does not turn an everyday search into a personal label or one-to-one recommendation.",
+    "sections": [
+      {
+        "title": "What this term means in plain English",
+        "paragraphs": [
+          "Tea infusion versus decoction is easiest to understand by starting with the kitchen question behind the words: what is being prepared, what form is the ingredient in, and what result does the cook expect in flavor, aroma, and texture? That approach is more useful than assuming every tea or herb page makes a broad promise.",
+          "In practice, a reader may encounter the term on product labels, recipe pages, or cultural food writing. The most reliable next step is to identify the actual food ingredient and its intended use rather than treating a broad phrase as a guarantee."
+        ]
+      },
+      {
+        "title": "Why readers look for this idea",
+        "paragraphs": [
+          "Searchers often want a quick answer because the vocabulary around teas, herbs, cookware, and pantry ingredients can feel inconsistent. A clear definition creates a bridge between a grocery shelf and a home recipe. USDA FoodData Central is one public starting point for neutral food-data context."
+        ]
+      },
+      {
+        "title": "How HerbGuide uses the term",
+        "paragraphs": [
+          "HerbGuide uses tea infusion versus decoction in a food-first way. We explain the phrase, give a kitchen example, and point readers to related pages. When traditional language appears, it is presented as part of a historical and cultural framework—not as a modern clinical category."
+        ]
+      },
+      {
+        "title": "A practical kitchen example",
+        "paragraphs": [
+          "A beginner can turn this idea into a useful kitchen habit: choose one food-grade ingredient, use a small amount, notice the aroma, and write down what changed after steeping or cooking. Keep the recipe simple enough that one flavor is easy to recognize.",
+          "When a product is sold as a concentrated supplement, the situation is different. NCCIH explains that supplements may differ from research products and can have different safety considerations; this article stays on the food-and-kitchen side of that boundary."
+        ]
+      },
+      {
+        "title": "Use this topic with clear boundaries",
+        "paragraphs": [
+          "Food preparation is not individualized guidance. Buy food-grade ingredients from reliable sellers, store dried items away from moisture, and use ordinary food-safety practices. FDA guidance on spices recommends basic food handling and recognizes that cooking can be part of safe food preparation."
+        ]
+      },
+      {
+        "title": "Suggested HerbGuide reading",
+        "paragraphs": [],
+        "bullets": [
+          "What Is Traditional Herb Theory?",
+          "Kitchen Traditions",
+          "Herb Library"
+        ]
+      }
+    ],
+    "references": [
+      "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/",
+      "U.S. Food and Drug Administration. Questions & Answers on Improving the Safety of Spices. https://www.fda.gov/food/risk-and-safety-assessments-food/questions-answers-improving-safety-spices",
+      "National Center for Complementary and Integrative Health. Dietary and Herbal Supplements. https://www.nccih.nih.gov/health/dietary-and-herbal-supplements",
+      "U.S. Food and Drug Administration. CPG Sec. 525.750: Spices—Definitions. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions"
+    ]
+  },
+  {
+    "slug": "herbal-tea-storage-how-to-keep-dried-blends-fresh",
+    "title": "Herbal Tea Storage: How to Keep Dried Blends Fresh",
+    "description": "A plain-English guide to herbal tea storage: how to keep dried blends fresh, dry, and aromatic in the pantry.",
+    "eyebrow": "Basics & Concepts",
+    "intro": "This is a plain-English guide to herbal tea storage for readers who want clear kitchen language before they make a tea, compare ingredients, or browse traditional food content. HerbGuide uses food and traditional terminology as educational context. It does not turn an everyday search into a personal label or one-to-one recommendation.",
+    "sections": [
+      {
+        "title": "What this term means in plain English",
+        "paragraphs": [
+          "Herbal tea storage is easiest to understand by starting with the kitchen question behind the words: what is being prepared, what form is the ingredient in, and what result does the cook expect in flavor, aroma, and texture? That approach is more useful than assuming every tea or herb page makes a broad promise.",
+          "In practice, a reader may encounter the term on product labels, recipe pages, or cultural food writing. The most reliable next step is to identify the actual food ingredient and its intended use rather than treating a broad phrase as a guarantee."
+        ]
+      },
+      {
+        "title": "Why readers look for this idea",
+        "paragraphs": [
+          "Searchers often want a quick answer because the vocabulary around teas, herbs, cookware, and pantry ingredients can feel inconsistent. A clear definition creates a bridge between a grocery shelf and a home recipe. USDA FoodData Central is one public starting point for neutral food-data context."
+        ]
+      },
+      {
+        "title": "How HerbGuide uses the term",
+        "paragraphs": [
+          "HerbGuide uses herbal tea storage in a food-first way. We explain the phrase, give a kitchen example, and point readers to related pages. When traditional language appears, it is presented as part of a historical and cultural framework—not as a modern clinical category."
+        ]
+      },
+      {
+        "title": "A practical kitchen example",
+        "paragraphs": [
+          "A beginner can turn this idea into a useful kitchen habit: choose one food-grade ingredient, use a small amount, notice the aroma, and write down what changed after steeping or cooking. Keep the recipe simple enough that one flavor is easy to recognize.",
+          "When a product is sold as a concentrated supplement, the situation is different. NCCIH explains that supplements may differ from research products and can have different safety considerations; this article stays on the food-and-kitchen side of that boundary."
+        ]
+      },
+      {
+        "title": "Use this topic with clear boundaries",
+        "paragraphs": [
+          "Food preparation is not individualized guidance. Buy food-grade ingredients from reliable sellers, store dried items away from moisture, and use ordinary food-safety practices. FDA guidance on spices recommends basic food handling and recognizes that cooking can be part of safe food preparation."
+        ]
+      },
+      {
+        "title": "Suggested HerbGuide reading",
+        "paragraphs": [],
+        "bullets": [
+          "The Chinese Pantry Starter Kit",
+          "Kitchen Traditions",
+          "Balanced Pantry Habits"
+        ]
+      }
+    ],
+    "references": [
+      "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/",
+      "U.S. Food and Drug Administration. Questions & Answers on Improving the Safety of Spices. https://www.fda.gov/food/risk-and-safety-assessments-food/questions-answers-improving-safety-spices",
+      "National Center for Complementary and Integrative Health. Dietary and Herbal Supplements. https://www.nccih.nih.gov/health/dietary-and-herbal-supplements",
+      "U.S. Food and Drug Administration. CPG Sec. 525.750: Spices—Definitions. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions"
+    ]
+  },
+  {
+    "slug": "how-long-does-herbal-tea-last-a-simple-pantry-guide",
+    "title": "How Long Does Herbal Tea Last? A Simple Pantry Guide",
+    "description": "A plain-English guide to herbal tea freshness: how long dried herbal tea lasts and how to tell when it has faded.",
+    "eyebrow": "Basics & Concepts",
+    "intro": "This is a plain-English guide to herbal tea freshness for readers who want clear kitchen language before they make a tea, compare ingredients, or browse traditional food content. HerbGuide uses food and traditional terminology as educational context. It does not turn an everyday search into a personal label or one-to-one recommendation.",
+    "sections": [
+      {
+        "title": "What this term means in plain English",
+        "paragraphs": [
+          "Herbal tea freshness is easiest to understand by starting with the kitchen question behind the words: what is being prepared, what form is the ingredient in, and what result does the cook expect in flavor, aroma, and texture? That approach is more useful than assuming every tea or herb page makes a broad promise.",
+          "In practice, a reader may encounter the term on product labels, recipe pages, or cultural food writing. The most reliable next step is to identify the actual food ingredient and its intended use rather than treating a broad phrase as a guarantee."
+        ]
+      },
+      {
+        "title": "Why readers look for this idea",
+        "paragraphs": [
+          "Searchers often want a quick answer because the vocabulary around teas, herbs, cookware, and pantry ingredients can feel inconsistent. A clear definition creates a bridge between a grocery shelf and a home recipe. USDA FoodData Central is one public starting point for neutral food-data context."
+        ]
+      },
+      {
+        "title": "How HerbGuide uses the term",
+        "paragraphs": [
+          "HerbGuide uses herbal tea freshness in a food-first way. We explain the phrase, give a kitchen example, and point readers to related pages. When traditional language appears, it is presented as part of a historical and cultural framework—not as a modern clinical category."
+        ]
+      },
+      {
+        "title": "A practical kitchen example",
+        "paragraphs": [
+          "A beginner can turn this idea into a useful kitchen habit: choose one food-grade ingredient, use a small amount, notice the aroma, and write down what changed after steeping or cooking. Keep the recipe simple enough that one flavor is easy to recognize.",
+          "When a product is sold as a concentrated supplement, the situation is different. NCCIH explains that supplements may differ from research products and can have different safety considerations; this article stays on the food-and-kitchen side of that boundary."
+        ]
+      },
+      {
+        "title": "Use this topic with clear boundaries",
+        "paragraphs": [
+          "Food preparation is not individualized guidance. Buy food-grade ingredients from reliable sellers, store dried items away from moisture, and use ordinary food-safety practices. FDA guidance on spices recommends basic food handling and recognizes that cooking can be part of safe food preparation."
+        ]
+      },
+      {
+        "title": "Suggested HerbGuide reading",
+        "paragraphs": [],
+        "bullets": [
+          "Herbal Tea Storage",
+          "The Chinese Pantry Starter Kit",
+          "Balanced Pantry Habits"
+        ]
+      }
+    ],
+    "references": [
+      "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/",
+      "U.S. Food and Drug Administration. Questions & Answers on Improving the Safety of Spices. https://www.fda.gov/food/risk-and-safety-assessments-food/questions-answers-improving-safety-spices",
+      "National Center for Complementary and Integrative Health. Dietary and Herbal Supplements. https://www.nccih.nih.gov/health/dietary-and-herbal-supplements",
+      "U.S. Food and Drug Administration. CPG Sec. 525.750: Spices—Definitions. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions"
+    ]
+  },
 ];
 
 

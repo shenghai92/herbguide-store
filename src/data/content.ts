@@ -328,6 +328,31 @@ const rawBasicsCards = [
     "title": "How to Steep Loose-Leaf Herbal Tea: A Clear Beginner Method",
     "text": "A plain-English guide to steeping loose-leaf herbal tea: a clear beginner method for infusing dried leaves and flowers."
   },
+  {
+    "slug": "loose-leaf-tea-vs-tea-bags-a-practical-kitchen-comparison",
+    "title": "Loose-Leaf Tea vs. Tea Bags: A Practical Kitchen Comparison",
+    "text": "A plain-English guide to loose-leaf tea versus tea bags: how the two forms differ in flavor, steeping, and everyday kitchen use."
+  },
+  {
+    "slug": "cold-brew-herbal-tea-a-plain-english-make-ahead-guide",
+    "title": "Cold Brew Herbal Tea: A Plain-English Make-Ahead Guide",
+    "text": "A plain-English guide to cold brew herbal tea: a make-ahead method for steeping herbs and botanicals slowly in cool water."
+  },
+  {
+    "slug": "tea-infusion-vs-decoction-a-plain-english-kitchen-difference",
+    "title": "Tea Infusion vs. Decoction: A Plain-English Kitchen Difference",
+    "text": "A plain-English guide to tea infusion versus decoction: how steeping and simmering extract flavor differently in the kitchen."
+  },
+  {
+    "slug": "herbal-tea-storage-how-to-keep-dried-blends-fresh",
+    "title": "Herbal Tea Storage: How to Keep Dried Blends Fresh",
+    "text": "A plain-English guide to herbal tea storage: how to keep dried blends fresh, dry, and aromatic in the pantry."
+  },
+  {
+    "slug": "how-long-does-herbal-tea-last-a-simple-pantry-guide",
+    "title": "How Long Does Herbal Tea Last? A Simple Pantry Guide",
+    "text": "A plain-English guide to herbal tea freshness: how long dried herbal tea lasts and how to tell when it has faded."
+  },
 ];
 
 export const basicsCards = rawBasicsCards.map((card) => sanitizeContentCard(card));
