@@ -353,6 +353,31 @@ const rawBasicsCards = [
     "title": "How Long Does Herbal Tea Last? A Simple Pantry Guide",
     "text": "A plain-English guide to herbal tea freshness: how long dried herbal tea lasts and how to tell when it has faded."
   },
+  {
+    "slug": "tea-blends-for-beginners-a-practical-flavor-first-guide",
+    "title": "Tea Blends for Beginners: A Practical Flavor-First Guide",
+    "text": "A plain-English guide to tea blends: how to combine flavors in a balanced, flavor-first way for beginners."
+  },
+  {
+    "slug": "floral-tea-basics-how-to-brew-a-balanced-fragrant-cup",
+    "title": "Floral Tea Basics: How to Brew a Balanced, Fragrant Cup",
+    "text": "A plain-English guide to floral tea: how to brew a balanced, fragrant cup from dried flowers."
+  },
+  {
+    "slug": "roasted-tea-basics-a-guide-to-toasty-leaves-and-grains",
+    "title": "Roasted Tea Basics: A Guide to Toasty Leaves and Grains",
+    "text": "A plain-English guide to roasted tea: how toasty leaves and grains develop their warm, nutty flavor."
+  },
+  {
+    "slug": "what-is-gongfu-tea-a-plain-english-tea-brewing-introduction",
+    "title": "What Is Gongfu Tea? A Plain-English Tea-Brewing Introduction",
+    "text": "A plain-English guide to gongfu tea: a tea-brewing introduction to the small-pot, multiple-infusion method."
+  },
+  {
+    "slug": "chinese-tea-ceremony-basics-a-respectful-beginner-introduction",
+    "title": "Chinese Tea Ceremony Basics: A Respectful Beginner Introduction",
+    "text": "A plain-English guide to the Chinese tea ceremony: a respectful beginner introduction to its steps and etiquette."
+  },
 ];
 
 export const basicsCards = rawBasicsCards.map((card) => sanitizeContentCard(card));
